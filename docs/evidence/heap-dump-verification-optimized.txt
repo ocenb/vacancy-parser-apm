@@ -1,0 +1,15 @@
+command_output: 549231:
+Dumping heap to /home/unix-user/projects/vacancy-parser-apm/target/exp-run/heap-optimized.hprof ...
+Heap dump file created [101990054 bytes in 0.151 secs]
+file_path: heap-optimized.hprof
+file_size_bytes: 101990054
+file_size_mb: 97.27
+hprof_header: JAVA PROFILE 1.0.2
+id_size_bytes: 8
+record_counts:
+  0x01 (UTF8_STRING): 203601
+  0x02 (LOAD_CLASS): 13975
+  0x04 (STACK_FRAME): 856
+  0x05 (STACK_TRACE): 90
+  0x1C (HEAP_DUMP_SEGMENT): 89
+  0x2C (HEAP_DUMP_END): 1

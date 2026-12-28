@@ -1,0 +1,265 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.baselineUnoptimizedForLoop
+# Parameters: (batchSize = 50)
+
+# Run progress: 0.00% complete, ETA 00:01:52
+# Fork: 1 of 1
+# Warmup Iteration   1: 0.052 ops/ms
+# Warmup Iteration   2: 0.079 ops/ms
+Iteration   1: 0.095 ops/ms
+Iteration   2: 0.091 ops/ms
+Iteration   3: 0.092 ops/ms
+Iteration   4: 0.092 ops/ms
+Iteration   5: 0.093 ops/ms
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.baselineUnoptimizedForLoop":
+  0.093 ±(99.9%) 0.006 ops/ms [Average]
+  (min, avg, max) = (0.091, 0.093, 0.095), stdev = 0.002
+  CI (99.9%): [0.087, 0.099] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedForLoop
+# Parameters: (batchSize = 50)
+
+# Run progress: 12.50% complete, ETA 00:01:41
+# Fork: 1 of 1
+# Warmup Iteration   1: 0.080 ops/ms
+# Warmup Iteration   2: 0.098 ops/ms
+Iteration   1: 0.121 ops/ms
+Iteration   2: 0.118 ops/ms
+Iteration   3: 0.113 ops/ms
+Iteration   4: 0.121 ops/ms
+Iteration   5: 0.120 ops/ms
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedForLoop":
+  0.119 ±(99.9%) 0.013 ops/ms [Average]
+  (min, avg, max) = (0.113, 0.119, 0.121), stdev = 0.003
+  CI (99.9%): [0.106, 0.131] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedParallelStream
+# Parameters: (batchSize = 50)
+
+# Run progress: 25.00% complete, ETA 00:01:26
+# Fork: 1 of 1
+# Warmup Iteration   1: 0.171 ops/ms
+# Warmup Iteration   2: 0.329 ops/ms
+Iteration   1: 0.350 ops/ms
+Iteration   2: 0.332 ops/ms
+Iteration   3: 0.358 ops/ms
+Iteration   4: 0.371 ops/ms
+Iteration   5: 0.343 ops/ms
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedParallelStream":
+  0.351 ±(99.9%) 0.058 ops/ms [Average]
+  (min, avg, max) = (0.332, 0.351, 0.371), stdev = 0.015
+  CI (99.9%): [0.293, 0.408] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedSequentialStream
+# Parameters: (batchSize = 50)
+
+# Run progress: 37.50% complete, ETA 00:01:12
+# Fork: 1 of 1
+# Warmup Iteration   1: 0.080 ops/ms
+# Warmup Iteration   2: 0.116 ops/ms
+Iteration   1: 0.107 ops/ms
+Iteration   2: 0.124 ops/ms
+Iteration   3: 0.102 ops/ms
+Iteration   4: 0.096 ops/ms
+Iteration   5: 0.109 ops/ms
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedSequentialStream":
+  0.108 ±(99.9%) 0.040 ops/ms [Average]
+  (min, avg, max) = (0.096, 0.108, 0.124), stdev = 0.010
+  CI (99.9%): [0.068, 0.147] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.baselineUnoptimizedForLoop
+# Parameters: (batchSize = 50)
+
+# Run progress: 50.00% complete, ETA 00:00:58
+# Fork: 1 of 1
+# Warmup Iteration   1: 19.404 ms/op
+# Warmup Iteration   2: 12.916 ms/op
+Iteration   1: 11.716 ms/op
+Iteration   2: 11.512 ms/op
+Iteration   3: 11.335 ms/op
+Iteration   4: 11.062 ms/op
+Iteration   5: 10.851 ms/op
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.baselineUnoptimizedForLoop":
+  11.295 ±(99.9%) 1.330 ms/op [Average]
+  (min, avg, max) = (10.851, 11.295, 11.716), stdev = 0.345
+  CI (99.9%): [9.965, 12.625] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedForLoop
+# Parameters: (batchSize = 50)
+
+# Run progress: 62.50% complete, ETA 00:00:43
+# Fork: 1 of 1
+# Warmup Iteration   1: 13.919 ms/op
+# Warmup Iteration   2: 9.067 ms/op
+Iteration   1: 8.685 ms/op
+Iteration   2: 9.094 ms/op
+Iteration   3: 8.623 ms/op
+Iteration   4: 8.132 ms/op
+Iteration   5: 8.137 ms/op
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedForLoop":
+  8.534 ±(99.9%) 1.568 ms/op [Average]
+  (min, avg, max) = (8.132, 8.534, 9.094), stdev = 0.407
+  CI (99.9%): [6.966, 10.102] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedParallelStream
+# Parameters: (batchSize = 50)
+
+# Run progress: 75.00% complete, ETA 00:00:28
+# Fork: 1 of 1
+# Warmup Iteration   1: 6.224 ms/op
+# Warmup Iteration   2: 2.887 ms/op
+Iteration   1: 2.776 ms/op
+Iteration   2: 2.704 ms/op
+Iteration   3: 2.666 ms/op
+Iteration   4: 2.851 ms/op
+Iteration   5: 2.724 ms/op
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedParallelStream":
+  2.744 ±(99.9%) 0.277 ms/op [Average]
+  (min, avg, max) = (2.666, 2.744, 2.851), stdev = 0.072
+  CI (99.9%): [2.467, 3.021] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /home/unix-user/.local/share/mise/installs/java/temurin-21.0.13.1+2.0.LTS/bin/java
+# VM options: -Xms256m -Xmx512m
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedSequentialStream
+# Parameters: (batchSize = 50)
+
+# Run progress: 87.50% complete, ETA 00:00:14
+# Fork: 1 of 1
+# Warmup Iteration   1: 13.370 ms/op
+# Warmup Iteration   2: 8.714 ms/op
+Iteration   1: 8.230 ms/op
+Iteration   2: 8.499 ms/op
+Iteration   3: 8.628 ms/op
+Iteration   4: 9.516 ms/op
+Iteration   5: 9.075 ms/op
+
+
+Result "com.example.vacancyparser.benchmark.ParsingBenchmark.optimizedSequentialStream":
+  8.790 ±(99.9%) 1.956 ms/op [Average]
+  (min, avg, max) = (8.230, 8.790, 9.516), stdev = 0.508
+  CI (99.9%): [6.833, 10.746] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:01:55
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                    (batchSize)   Mode  Cnt   Score   Error   Units
+ParsingBenchmark.baselineUnoptimizedForLoop           50  thrpt    5   0.093 ± 0.006  ops/ms
+ParsingBenchmark.optimizedForLoop                     50  thrpt    5   0.119 ± 0.013  ops/ms
+ParsingBenchmark.optimizedParallelStream              50  thrpt    5   0.351 ± 0.058  ops/ms
+ParsingBenchmark.optimizedSequentialStream            50  thrpt    5   0.108 ± 0.040  ops/ms
+ParsingBenchmark.baselineUnoptimizedForLoop           50   avgt    5  11.295 ± 1.330   ms/op
+ParsingBenchmark.optimizedForLoop                     50   avgt    5   8.534 ± 1.568   ms/op
+ParsingBenchmark.optimizedParallelStream              50   avgt    5   2.744 ± 0.277   ms/op
+ParsingBenchmark.optimizedSequentialStream            50   avgt    5   8.790 ± 1.956   ms/op
+
+Benchmark result is saved to /home/unix-user/projects/vacancy-parser-apm/docs/evidence/jmh-results.json

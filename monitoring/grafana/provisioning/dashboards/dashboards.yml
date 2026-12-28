@@ -1,0 +1,6 @@
+apiVersion: 1
+providers:
+  - name: vacancy-parser-apm
+    type: file
+    options:
+      path: ${APM_DASHBOARDS_PATH}

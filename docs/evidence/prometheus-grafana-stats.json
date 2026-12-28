@@ -1,0 +1,311 @@
+{
+  "parsing_success_rate": [
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline"
+      },
+      "count": 37,
+      "min": 0.167,
+      "avg": 3.668,
+      "max": 11.583,
+      "last": 0.293
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized"
+      },
+      "count": 31,
+      "min": 0.721,
+      "avg": 230.266,
+      "max": 404.583,
+      "last": 24.629
+    }
+  ],
+  "parsing_error_rate": [
+    {
+      "metric": {
+        "mode": "optimized",
+        "reason": "http_404"
+      },
+      "count": 28,
+      "min": 0.331,
+      "avg": 2.526,
+      "max": 4.083,
+      "last": 0.331
+    }
+  ],
+  "parsing_p50_ms": [
+    {
+      "metric": {
+        "mode": "baseline"
+      },
+      "count": 45,
+      "min": 3.862,
+      "avg": 5.602,
+      "max": 14.68,
+      "last": 4.893
+    },
+    {
+      "metric": {
+        "mode": "optimized"
+      },
+      "count": 31,
+      "min": 1.701,
+      "avg": 2.712,
+      "max": 13.515,
+      "last": 1.72
+    }
+  ],
+  "parsing_p95_ms": [
+    {
+      "metric": {
+        "mode": "baseline"
+      },
+      "count": 45,
+      "min": 5.443,
+      "avg": 1094.434,
+      "max": 4223.385,
+      "last": 6.781
+    },
+    {
+      "metric": {
+        "mode": "optimized"
+      },
+      "count": 31,
+      "min": 6.254,
+      "avg": 12.493,
+      "max": 149.876,
+      "last": 8.469
+    }
+  ],
+  "stage_avg_ms": [
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline",
+        "stage": "db_save"
+      },
+      "count": 44,
+      "min": 1.744,
+      "avg": 190.427,
+      "max": 591.62,
+      "last": 1.744
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline",
+        "stage": "dom_parse"
+      },
+      "count": 44,
+      "min": 0.324,
+      "avg": 0.472,
+      "max": 1.078,
+      "last": 0.324
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline",
+        "stage": "extract_fields"
+      },
+      "count": 44,
+      "min": 0.351,
+      "avg": 0.639,
+      "max": 1.43,
+      "last": 0.351
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline",
+        "stage": "fetch_html"
+      },
+      "count": 44,
+      "min": 1.782,
+      "avg": 2.289,
+      "max": 3.385,
+      "last": 1.867
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized",
+        "stage": "db_save"
+      },
+      "count": 30,
+      "min": 0.345,
+      "avg": 0.446,
+      "max": 0.857,
+      "last": 0.366
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized",
+        "stage": "dom_parse"
+      },
+      "count": 30,
+      "min": 0.241,
+      "avg": 0.305,
+      "max": 0.675,
+      "last": 0.243
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized",
+        "stage": "extract_fields"
+      },
+      "count": 30,
+      "min": 0.166,
+      "avg": 0.258,
+      "max": 0.68,
+      "last": 0.166
+    },
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized",
+        "stage": "fetch_html"
+      },
+      "count": 30,
+      "min": 1.581,
+      "avg": 2.002,
+      "max": 3.476,
+      "last": 1.672
+    }
+  ],
+  "db_records_current": [
+    {
+      "metric": {
+        "__name__": "vacancy_db_records_current",
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline"
+      },
+      "count": 33,
+      "min": 1500.0,
+      "avg": 1552.545,
+      "max": 1638.0,
+      "last": 1638.0
+    },
+    {
+      "metric": {
+        "__name__": "vacancy_db_records_current",
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized"
+      },
+      "count": 31,
+      "min": 1500.0,
+      "avg": 5507.935,
+      "max": 10409.0,
+      "last": 10409.0
+    }
+  ],
+  "db_records_saved_total": [
+    {
+      "metric": {
+        "__name__": "vacancy_db_records_saved_total",
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "baseline"
+      },
+      "count": 33,
+      "min": 0.0,
+      "avg": 113.485,
+      "max": 272.0,
+      "last": 272.0
+    },
+    {
+      "metric": {
+        "__name__": "vacancy_db_records_saved_total",
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "mode": "optimized"
+      },
+      "count": 31,
+      "min": 0.0,
+      "avg": 6745.71,
+      "max": 14335.0,
+      "last": 14335.0
+    }
+  ],
+  "threads_blocked": [
+    {
+      "metric": {
+        "__name__": "jvm_threads_states_threads",
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser",
+        "state": "blocked"
+      },
+      "count": 64,
+      "min": 0.0,
+      "avg": 14.297,
+      "max": 66.0,
+      "last": 0.0
+    }
+  ],
+  "process_cpu_pct": [
+    {
+      "metric": {
+        "application": "vacancy-parser",
+        "instance": "127.0.0.1:8080",
+        "job": "vacancy-parser"
+      },
+      "count": 64,
+      "min": 0.0,
+      "avg": 14.168,
+      "max": 38.031,
+      "last": 0.042
+    }
+  ],
+  "heap_used_mb": [
+    {
+      "metric": {},
+      "count": 64,
+      "min": 48.547,
+      "avg": 124.095,
+      "max": 219.778,
+      "last": 149.986
+    }
+  ],
+  "heap_committed_mb": [
+    {
+      "metric": {},
+      "count": 64,
+      "min": 256.0,
+      "avg": 256.016,
+      "max": 257.0,
+      "last": 256.0
+    }
+  ]
+}

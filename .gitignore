@@ -1,0 +1,12 @@
+target/
+data/
+*.hprof
+*.jfr
+*.mv.db
+*.trace.db
+jmeter.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+__pycache__/

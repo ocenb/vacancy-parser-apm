@@ -1,0 +1,253 @@
+{
+  "annotations": { "list": [] },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 1,
+  "id": null,
+  "links": [],
+  "panels": [
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ops",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 12 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 12, "x": 0, "y": 0 },
+      "id": 1,
+      "options": { "legend": { "displayMode": "list", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "sum by (mode) (rate(vacancy_parsing_success_total[15s]))",
+          "legendFormat": "Успешные ({{mode}})",
+          "refId": "A"
+        },
+        {
+          "expr": "sum by (mode) (rate(vacancy_parsing_errors_total[15s]))",
+          "legendFormat": "Ошибки ({{mode}})",
+          "refId": "B"
+        }
+      ],
+      "title": "Парсинг: успешные и ошибки (операций/с)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 10 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 12, "x": 12, "y": 0 },
+      "id": 2,
+      "options": { "legend": { "displayMode": "list", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, sum by (le, mode) (rate(vacancy_parsing_duration_seconds_bucket[15s]))) * 1000",
+          "legendFormat": "p50 ({{mode}})",
+          "refId": "A"
+        },
+        {
+          "expr": "histogram_quantile(0.95, sum by (le, mode) (rate(vacancy_parsing_duration_seconds_bucket[15s]))) * 1000",
+          "legendFormat": "p95 ({{mode}})",
+          "refId": "B"
+        }
+      ],
+      "title": "Длительность парсинга вакансии (p50 и p95)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 10 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 12, "x": 0, "y": 9 },
+      "id": 3,
+      "options": { "legend": { "displayMode": "list", "placement": "bottom", "calcs": ["max"] } },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum by (le, stage, mode) (rate(vacancy_parsing_stage_duration_seconds_bucket[15s]))) * 1000",
+          "legendFormat": "{{stage}} ({{mode}})",
+          "refId": "A"
+        }
+      ],
+      "title": "Длительность по этапам парсинга (p95, мс)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 12 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 12, "x": 12, "y": 9 },
+      "id": 4,
+      "options": { "legend": { "displayMode": "list", "placement": "bottom", "calcs": ["max"] } },
+      "targets": [
+        {
+          "expr": "vacancy_db_records_current",
+          "legendFormat": "Записей в H2 ({{mode}})",
+          "refId": "A"
+        },
+        {
+          "expr": "vacancy_db_records_saved_total",
+          "legendFormat": "Всего сохранено ({{mode}})",
+          "refId": "B"
+        }
+      ],
+      "title": "Записи в базе данных H2",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "decmbytes",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 15 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 12, "x": 0, "y": 18 },
+      "id": 5,
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "sum(jvm_memory_used_bytes{area=\"heap\"}) / 1048576",
+          "legendFormat": "Heap Used (МБ)",
+          "refId": "A"
+        },
+        {
+          "expr": "sum(jvm_memory_committed_bytes{area=\"heap\"}) / 1048576",
+          "legendFormat": "Heap Committed (МБ)",
+          "refId": "B"
+        }
+      ],
+      "title": "Память JVM Heap во времени",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 10 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 12, "x": 12, "y": 18 },
+      "id": 6,
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "sum by (state) (jvm_threads_states_threads{state=~\"runnable|blocked|timed-waiting\"})",
+          "legendFormat": "{{state}}",
+          "refId": "A"
+        },
+        {
+          "expr": "jvm_threads_live_threads",
+          "legendFormat": "live (всего)",
+          "refId": "B"
+        }
+      ],
+      "title": "Потоки JVM по состояниям во времени",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 12 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 8, "x": 0, "y": 27 },
+      "id": 7,
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "sum(rate(jvm_gc_pause_seconds_count[15s])) * 60",
+          "legendFormat": "Паузы GC (/мин)",
+          "refId": "A"
+        },
+        {
+          "expr": "(sum(rate(jvm_gc_pause_seconds_sum[15s])) / clamp_min(sum(rate(jvm_gc_pause_seconds_count[15s])), 0.0001)) * 1000",
+          "legendFormat": "Средн. пауза (мс)",
+          "refId": "B"
+        }
+      ],
+      "title": "Сборка мусора (GC)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "min": 0,
+          "max": 1,
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 12 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 8, "x": 8, "y": 27 },
+      "id": 8,
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "process_cpu_usage",
+          "legendFormat": "Process CPU",
+          "refId": "A"
+        },
+        {
+          "expr": "system_cpu_usage",
+          "legendFormat": "System CPU",
+          "refId": "B"
+        }
+      ],
+      "title": "Загрузка CPU (JVM и система)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 10 }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 9, "w": 8, "x": 16, "y": 27 },
+      "id": 9,
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] } },
+      "targets": [
+        {
+          "expr": "sum by (uri) (rate(http_server_requests_seconds_count{uri=~\"/answer.*|/parse/sync|/post\"}[15s]))",
+          "legendFormat": "{{uri}}",
+          "refId": "A"
+        }
+      ],
+      "title": "Пропускная способность HTTP (RPS)",
+      "type": "timeseries"
+    }
+  ],
+  "refresh": "2s",
+  "schemaVersion": 39,
+  "tags": ["apm", "vacancy-parser", "jvm"],
+  "templating": { "list": [] },
+  "time": { "from": "now-10m", "to": "now" },
+  "title": "Vacancy Parser APM — Парсинг, БД и JVM",
+  "uid": "vacancy-parser-apm",
+  "version": 2
+}

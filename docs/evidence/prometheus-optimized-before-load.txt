@@ -1,0 +1,1376 @@
+# HELP application_ready_time_seconds Time taken for the application to be ready to service requests
+# TYPE application_ready_time_seconds gauge
+application_ready_time_seconds{application="vacancy-parser",main_application_class="com.example.vacancyparser.VacancyParserApplication"} 2.876
+# HELP application_started_time_seconds Time taken to start the application
+# TYPE application_started_time_seconds gauge
+application_started_time_seconds{application="vacancy-parser",main_application_class="com.example.vacancyparser.VacancyParserApplication"} 2.457
+# HELP disk_free_bytes Usable space for path
+# TYPE disk_free_bytes gauge
+disk_free_bytes{application="vacancy-parser",path="/tmp/apm-tools/."} 9.28856485888E11
+# HELP disk_total_bytes Total space for path
+# TYPE disk_total_bytes gauge
+disk_total_bytes{application="vacancy-parser",path="/tmp/apm-tools/."} 1.081101176832E12
+# HELP executor_active_threads The approximate number of threads that are actively executing tasks
+# TYPE executor_active_threads gauge
+executor_active_threads{application="vacancy-parser",name="applicationTaskExecutor"} 0.0
+executor_active_threads{application="vacancy-parser",name="taskScheduler"} 0.0
+# HELP executor_completed_tasks_total The approximate total number of tasks that have completed execution
+# TYPE executor_completed_tasks_total counter
+executor_completed_tasks_total{application="vacancy-parser",name="applicationTaskExecutor"} 0.0
+executor_completed_tasks_total{application="vacancy-parser",name="taskScheduler"} 28.0
+# HELP executor_pool_core_threads The core number of threads for the pool
+# TYPE executor_pool_core_threads gauge
+executor_pool_core_threads{application="vacancy-parser",name="applicationTaskExecutor"} 8.0
+executor_pool_core_threads{application="vacancy-parser",name="taskScheduler"} 1.0
+# HELP executor_pool_max_threads The maximum allowed number of threads in the pool
+# TYPE executor_pool_max_threads gauge
+executor_pool_max_threads{application="vacancy-parser",name="applicationTaskExecutor"} 2.147483647E9
+executor_pool_max_threads{application="vacancy-parser",name="taskScheduler"} 2.147483647E9
+# HELP executor_pool_size_threads The current number of threads in the pool
+# TYPE executor_pool_size_threads gauge
+executor_pool_size_threads{application="vacancy-parser",name="applicationTaskExecutor"} 0.0
+executor_pool_size_threads{application="vacancy-parser",name="taskScheduler"} 1.0
+# HELP executor_queue_remaining_tasks The number of additional elements that this queue can ideally accept without blocking
+# TYPE executor_queue_remaining_tasks gauge
+executor_queue_remaining_tasks{application="vacancy-parser",name="applicationTaskExecutor"} 2.147483647E9
+executor_queue_remaining_tasks{application="vacancy-parser",name="taskScheduler"} 2.147483647E9
+# HELP executor_queued_tasks The approximate number of tasks that are queued for execution
+# TYPE executor_queued_tasks gauge
+executor_queued_tasks{application="vacancy-parser",name="applicationTaskExecutor"} 0.0
+executor_queued_tasks{application="vacancy-parser",name="taskScheduler"} 1.0
+# HELP hikaricp_connections Total connections
+# TYPE hikaricp_connections gauge
+hikaricp_connections{application="vacancy-parser",pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_acquire_seconds Connection acquire time
+# TYPE hikaricp_connections_acquire_seconds summary
+hikaricp_connections_acquire_seconds_count{application="vacancy-parser",pool="HikariPool-1"} 3902
+hikaricp_connections_acquire_seconds_sum{application="vacancy-parser",pool="HikariPool-1"} 0.007228342
+# HELP hikaricp_connections_acquire_seconds_max Connection acquire time
+# TYPE hikaricp_connections_acquire_seconds_max gauge
+hikaricp_connections_acquire_seconds_max{application="vacancy-parser",pool="HikariPool-1"} 4.34504E-4
+# HELP hikaricp_connections_active Active connections
+# TYPE hikaricp_connections_active gauge
+hikaricp_connections_active{application="vacancy-parser",pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_creation_seconds Connection creation time
+# TYPE hikaricp_connections_creation_seconds summary
+hikaricp_connections_creation_seconds_count{application="vacancy-parser",pool="HikariPool-1"} 0
+hikaricp_connections_creation_seconds_sum{application="vacancy-parser",pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_creation_seconds_max Connection creation time
+# TYPE hikaricp_connections_creation_seconds_max gauge
+hikaricp_connections_creation_seconds_max{application="vacancy-parser",pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_idle Idle connections
+# TYPE hikaricp_connections_idle gauge
+hikaricp_connections_idle{application="vacancy-parser",pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_max Max connections
+# TYPE hikaricp_connections_max gauge
+hikaricp_connections_max{application="vacancy-parser",pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_min Min connections
+# TYPE hikaricp_connections_min gauge
+hikaricp_connections_min{application="vacancy-parser",pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_pending Pending threads
+# TYPE hikaricp_connections_pending gauge
+hikaricp_connections_pending{application="vacancy-parser",pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_timeout_total Connection timeout total count
+# TYPE hikaricp_connections_timeout_total counter
+hikaricp_connections_timeout_total{application="vacancy-parser",pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_usage_seconds Connection usage time
+# TYPE hikaricp_connections_usage_seconds summary
+hikaricp_connections_usage_seconds_count{application="vacancy-parser",pool="HikariPool-1"} 3902
+hikaricp_connections_usage_seconds_sum{application="vacancy-parser",pool="HikariPool-1"} 1.58
+# HELP hikaricp_connections_usage_seconds_max Connection usage time
+# TYPE hikaricp_connections_usage_seconds_max gauge
+hikaricp_connections_usage_seconds_max{application="vacancy-parser",pool="HikariPool-1"} 0.404
+# HELP http_server_requests_active_seconds  
+# TYPE http_server_requests_active_seconds histogram
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="120.0"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="137.438953471"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="160.345445716"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="183.251937961"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="206.158430206"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="229.064922451"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="251.971414696"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="274.877906944"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="366.503875925"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="458.129844906"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="549.755813887"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="641.381782868"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="733.007751849"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="824.63372083"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="916.259689811"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1007.885658792"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1099.511627776"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1466.015503701"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1832.519379626"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2199.023255551"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2565.527131476"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2932.031007401"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3298.534883326"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3665.038759251"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4031.542635176"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4398.046511104"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="5864.062014805"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="7200.0"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="+Inf"} 1
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="120.0"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="+Inf"} 0
+# HELP http_server_requests_active_seconds_gcount  
+# TYPE http_server_requests_active_seconds_gcount gauge
+http_server_requests_active_seconds_gcount{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN"} 1
+http_server_requests_active_seconds_gcount{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0
+# HELP http_server_requests_active_seconds_gsum  
+# TYPE http_server_requests_active_seconds_gsum gauge
+http_server_requests_active_seconds_gsum{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.003114939
+http_server_requests_active_seconds_gsum{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+# HELP http_server_requests_active_seconds_max  
+# TYPE http_server_requests_active_seconds_max gauge
+http_server_requests_active_seconds_max{application="vacancy-parser",exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.003118413
+http_server_requests_active_seconds_max{application="vacancy-parser",exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+# HELP http_server_requests_seconds  
+# TYPE http_server_requests_seconds histogram
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.001"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.001048576"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.001398101"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.001747626"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.002097151"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.002446676"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.002796201"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.003145726"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.003495251"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.003844776"} 8
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.004194304"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.005592405"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.006990506"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.008388607"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.009786708"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.011184809"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.01258291"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.013981011"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.015379112"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.016777216"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.022369621"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.027962026"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.033554431"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.039146836"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.044739241"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.050331646"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.055924051"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.061516456"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.067108864"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.089478485"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.111848106"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.134217727"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.156587348"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.178956969"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.20132659"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.223696211"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.246065832"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.268435456"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.357913941"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.447392426"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.536870911"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.626349396"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.715827881"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.805306366"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.894784851"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="0.984263336"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="1.073741824"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="1.431655765"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="1.789569706"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="2.147483647"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="2.505397588"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="2.863311529"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="3.22122547"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="3.579139411"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="3.937053352"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="4.294967296"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="5.726623061"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="7.158278826"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="8.589934591"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="10.021590356"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="11.453246121"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="12.884901886"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="14.316557651"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="15.748213416"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="17.179869184"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="22.906492245"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="28.633115306"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="30.0"} 9
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}",le="+Inf"} 9
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}"} 9
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}"} 0.006105814
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.001"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.001048576"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.001398101"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.001747626"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.002097151"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.002446676"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.002796201"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.003145726"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.003495251"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.003844776"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.004194304"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.005592405"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.006990506"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.008388607"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.009786708"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.011184809"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.01258291"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.013981011"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.015379112"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.016777216"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.022369621"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.027962026"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.033554431"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.039146836"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.044739241"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.050331646"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.055924051"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.061516456"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.067108864"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.089478485"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.111848106"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.134217727"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.156587348"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.178956969"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.20132659"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.223696211"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.246065832"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.268435456"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.357913941"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.447392426"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.536870911"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.626349396"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.715827881"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.805306366"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.894784851"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="0.984263336"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="1.073741824"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="1.431655765"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="1.789569706"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="2.147483647"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="2.505397588"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="2.863311529"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="3.22122547"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="3.579139411"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="3.937053352"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="4.294967296"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="5.726623061"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="7.158278826"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="8.589934591"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="10.021590356"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="11.453246121"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="12.884901886"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="14.316557651"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="15.748213416"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="17.179869184"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="22.906492245"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="28.633115306"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="30.0"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health",le="+Inf"} 2
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health"} 2
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health"} 0.047750223
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.001"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.001048576"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.001398101"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.001747626"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.002097151"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.002446676"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.002796201"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.003145726"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.003495251"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.003844776"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.004194304"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.005592405"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.006990506"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.008388607"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.009786708"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.011184809"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.01258291"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.013981011"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.015379112"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.016777216"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.022369621"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.027962026"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.033554431"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.039146836"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.044739241"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.050331646"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.055924051"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.061516456"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.067108864"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.089478485"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.111848106"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.134217727"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.156587348"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.178956969"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.20132659"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.223696211"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.246065832"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.268435456"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.357913941"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.447392426"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.536870911"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.626349396"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.715827881"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.805306366"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.894784851"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="0.984263336"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="1.073741824"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="1.431655765"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="1.789569706"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="2.147483647"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="2.505397588"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="2.863311529"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="3.22122547"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="3.579139411"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="3.937053352"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="4.294967296"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="5.726623061"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="7.158278826"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="8.589934591"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="10.021590356"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="11.453246121"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="12.884901886"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="14.316557651"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="15.748213416"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="17.179869184"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="22.906492245"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="28.633115306"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="30.0"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info",le="+Inf"} 1
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info"} 1
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info"} 0.007119541
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.001"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.001048576"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.001398101"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.001747626"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.002097151"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.002446676"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.002796201"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.003145726"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.003495251"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.003844776"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.004194304"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.005592405"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.006990506"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.008388607"} 2
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.009786708"} 3
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.011184809"} 3
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.01258291"} 3
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.013981011"} 3
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.015379112"} 5
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.016777216"} 5
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.022369621"} 6
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.027962026"} 6
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.033554431"} 6
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.039146836"} 6
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.044739241"} 6
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.050331646"} 6
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.055924051"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.061516456"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.067108864"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.089478485"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.111848106"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.134217727"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.156587348"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.178956969"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.20132659"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.223696211"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.246065832"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.268435456"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.357913941"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.447392426"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.536870911"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.626349396"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.715827881"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.805306366"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.894784851"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="0.984263336"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="1.073741824"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="1.431655765"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="1.789569706"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="2.147483647"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="2.505397588"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="2.863311529"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="3.22122547"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="3.579139411"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="3.937053352"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="4.294967296"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="5.726623061"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="7.158278826"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="8.589934591"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="10.021590356"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="11.453246121"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="12.884901886"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="14.316557651"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="15.748213416"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="17.179869184"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="22.906492245"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="28.633115306"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="30.0"} 7
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus",le="+Inf"} 7
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus"} 7
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus"} 0.123370509
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.001"} 62
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.001048576"} 69
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.001398101"} 157
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.001747626"} 238
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.002097151"} 291
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.002446676"} 321
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.002796201"} 342
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.003145726"} 366
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.003495251"} 413
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.003844776"} 466
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.004194304"} 511
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.005592405"} 589
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.006990506"} 623
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.008388607"} 634
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.009786708"} 639
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.011184809"} 640
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.01258291"} 641
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.013981011"} 641
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.015379112"} 641
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.016777216"} 642
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.022369621"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.027962026"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.033554431"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.039146836"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.044739241"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.050331646"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.055924051"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.061516456"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.067108864"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.089478485"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.111848106"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.134217727"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.156587348"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.178956969"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.20132659"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.223696211"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.246065832"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.268435456"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.357913941"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.447392426"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.536870911"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.626349396"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.715827881"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.805306366"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.894784851"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="0.984263336"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="1.073741824"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="1.431655765"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="1.789569706"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="2.147483647"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="2.505397588"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="2.863311529"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="3.22122547"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="3.579139411"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="3.937053352"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="4.294967296"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="5.726623061"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="7.158278826"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="8.589934591"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="10.021590356"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="11.453246121"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="12.884901886"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="14.316557651"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="15.748213416"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="17.179869184"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="22.906492245"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="28.633115306"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="30.0"} 646
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer",le="+Inf"} 646
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer"} 646
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer"} 1.932494209
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.001"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.001048576"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.001398101"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.001747626"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.002097151"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.002446676"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.002796201"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.003145726"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.003495251"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.003844776"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.004194304"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.005592405"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.006990506"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.008388607"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.009786708"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.011184809"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.01258291"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.013981011"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.015379112"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.016777216"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.022369621"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.027962026"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.033554431"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.039146836"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.044739241"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.050331646"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.055924051"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.061516456"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.067108864"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.089478485"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.111848106"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.134217727"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.156587348"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.178956969"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.20132659"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.223696211"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.246065832"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.268435456"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.357913941"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.447392426"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.536870911"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.626349396"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.715827881"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.805306366"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.894784851"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="0.984263336"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="1.073741824"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="1.431655765"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="1.789569706"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="2.147483647"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="2.505397588"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="2.863311529"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="3.22122547"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="3.579139411"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="3.937053352"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="4.294967296"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="5.726623061"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="7.158278826"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="8.589934591"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="10.021590356"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="11.453246121"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="12.884901886"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="14.316557651"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="15.748213416"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="17.179869184"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="22.906492245"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="28.633115306"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="30.0"} 1
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain",le="+Inf"} 1
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain"} 1
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain"} 0.020543785
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.001"} 901
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.001048576"} 906
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.001398101"} 937
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.001747626"} 946
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.002097151"} 957
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.002446676"} 959
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.002796201"} 960
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.003145726"} 960
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.003495251"} 961
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.003844776"} 962
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.004194304"} 963
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.005592405"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.006990506"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.008388607"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.009786708"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.011184809"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.01258291"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.013981011"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.015379112"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.016777216"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.022369621"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.027962026"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.033554431"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.039146836"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.044739241"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.050331646"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.055924051"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.061516456"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.067108864"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.089478485"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.111848106"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.134217727"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.156587348"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.178956969"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.20132659"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.223696211"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.246065832"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.268435456"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.357913941"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.447392426"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.536870911"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.626349396"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.715827881"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.805306366"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.894784851"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="0.984263336"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="1.073741824"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="1.431655765"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="1.789569706"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="2.147483647"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="2.505397588"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="2.863311529"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="3.22122547"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="3.579139411"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="3.937053352"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="4.294967296"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="5.726623061"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="7.158278826"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="8.589934591"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="10.021590356"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="11.453246121"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="12.884901886"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="14.316557651"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="15.748213416"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="17.179869184"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="22.906492245"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="28.633115306"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="30.0"} 965
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}",le="+Inf"} 965
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}"} 965
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}"} 0.518512931
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.001"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.001048576"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.001398101"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.001747626"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.002097151"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.002446676"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.002796201"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.003145726"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.003495251"} 0
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.003844776"} 3
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.004194304"} 11
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.005592405"} 105
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.006990506"} 159
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.008388607"} 215
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.009786708"} 250
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.011184809"} 271
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.01258291"} 293
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.013981011"} 302
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.015379112"} 307
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.016777216"} 314
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.022369621"} 323
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.027962026"} 325
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.033554431"} 325
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.039146836"} 325
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.044739241"} 325
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.050331646"} 325
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.055924051"} 325
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.061516456"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.067108864"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.089478485"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.111848106"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.134217727"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.156587348"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.178956969"} 326
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.20132659"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.223696211"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.246065832"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.268435456"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.357913941"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.447392426"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.536870911"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.626349396"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.715827881"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.805306366"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.894784851"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="0.984263336"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="1.073741824"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="1.431655765"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="1.789569706"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="2.147483647"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="2.505397588"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="2.863311529"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="3.22122547"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="3.579139411"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="3.937053352"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="4.294967296"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="5.726623061"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="7.158278826"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="8.589934591"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="10.021590356"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="11.453246121"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="12.884901886"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="14.316557651"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="15.748213416"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="17.179869184"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="22.906492245"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="28.633115306"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="30.0"} 327
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync",le="+Inf"} 327
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync"} 327
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync"} 2.848793079
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.001"} 147
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.001048576"} 159
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.001398101"} 227
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.001747626"} 270
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.002097151"} 291
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.002446676"} 300
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.002796201"} 308
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.003145726"} 315
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.003495251"} 317
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.003844776"} 318
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.004194304"} 318
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.005592405"} 318
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.006990506"} 319
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.008388607"} 319
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.009786708"} 319
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.011184809"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.01258291"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.013981011"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.015379112"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.016777216"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.022369621"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.027962026"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.033554431"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.039146836"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.044739241"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.050331646"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.055924051"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.061516456"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.067108864"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.089478485"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.111848106"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.134217727"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.156587348"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.178956969"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.20132659"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.223696211"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.246065832"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.268435456"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.357913941"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.447392426"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.536870911"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.626349396"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.715827881"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.805306366"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.894784851"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="0.984263336"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="1.073741824"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="1.431655765"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="1.789569706"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="2.147483647"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="2.505397588"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="2.863311529"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="3.22122547"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="3.579139411"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="3.937053352"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="4.294967296"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="5.726623061"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="7.158278826"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="8.589934591"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="10.021590356"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="11.453246121"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="12.884901886"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="14.316557651"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="15.748213416"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="17.179869184"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="22.906492245"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="28.633115306"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="30.0"} 320
+http_server_requests_seconds_bucket{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post",le="+Inf"} 320
+http_server_requests_seconds_count{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post"} 320
+http_server_requests_seconds_sum{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post"} 0.396560081
+# HELP http_server_requests_seconds_max  
+# TYPE http_server_requests_seconds_max gauge
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="CLIENT_ERROR",status="404",uri="/mock/vacancies/{id}"} 0.004167301
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health"} 0.045800584
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/info"} 0.007119541
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus"} 0.053156864
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/answer"} 0.020468346
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/diagnostics/explain"} 0.020543785
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/mock/vacancies/{id}"} 0.005536234
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="200",uri="/parse/sync"} 0.185113682
+http_server_requests_seconds_max{application="vacancy-parser",error="none",exception="none",method="POST",outcome="SUCCESS",status="202",uri="/post"} 0.010283626
+# HELP jdbc_connections_active Current number of active connections that have been allocated from the data source.
+# TYPE jdbc_connections_active gauge
+jdbc_connections_active{application="vacancy-parser",name="dataSource"} 0.0
+# HELP jdbc_connections_idle Number of established but idle connections.
+# TYPE jdbc_connections_idle gauge
+jdbc_connections_idle{application="vacancy-parser",name="dataSource"} 16.0
+# HELP jdbc_connections_max Maximum number of active connections that can be allocated at the same time.
+# TYPE jdbc_connections_max gauge
+jdbc_connections_max{application="vacancy-parser",name="dataSource"} 16.0
+# HELP jdbc_connections_min Minimum number of idle connections in the pool.
+# TYPE jdbc_connections_min gauge
+jdbc_connections_min{application="vacancy-parser",name="dataSource"} 16.0
+# HELP jvm_info JVM version info
+# TYPE jvm_info gauge
+jvm_info{application="vacancy-parser",runtime="OpenJDK Runtime Environment",vendor="Eclipse Adoptium",version="21.0.13.1+2-LTS"} 1
+# HELP jvm_buffer_count_buffers An estimate of the number of buffers in the pool
+# TYPE jvm_buffer_count_buffers gauge
+jvm_buffer_count_buffers{application="vacancy-parser",id="direct"} 33.0
+jvm_buffer_count_buffers{application="vacancy-parser",id="mapped"} 0.0
+jvm_buffer_count_buffers{application="vacancy-parser",id="mapped - 'non-volatile memory'"} 0.0
+# HELP jvm_buffer_memory_used_bytes An estimate of the memory that the Java virtual machine is using for this buffer pool
+# TYPE jvm_buffer_memory_used_bytes gauge
+jvm_buffer_memory_used_bytes{application="vacancy-parser",id="direct"} 2000932.0
+jvm_buffer_memory_used_bytes{application="vacancy-parser",id="mapped"} 0.0
+jvm_buffer_memory_used_bytes{application="vacancy-parser",id="mapped - 'non-volatile memory'"} 0.0
+# HELP jvm_buffer_total_capacity_bytes An estimate of the total capacity of the buffers in this pool
+# TYPE jvm_buffer_total_capacity_bytes gauge
+jvm_buffer_total_capacity_bytes{application="vacancy-parser",id="direct"} 2000932.0
+jvm_buffer_total_capacity_bytes{application="vacancy-parser",id="mapped"} 0.0
+jvm_buffer_total_capacity_bytes{application="vacancy-parser",id="mapped - 'non-volatile memory'"} 0.0
+# HELP jvm_classes_loaded_classes The number of classes that are currently loaded in the Java virtual machine
+# TYPE jvm_classes_loaded_classes gauge
+jvm_classes_loaded_classes{application="vacancy-parser"} 13092.0
+# HELP jvm_classes_unloaded_classes_total The number of classes unloaded in the Java virtual machine
+# TYPE jvm_classes_unloaded_classes_total counter
+jvm_classes_unloaded_classes_total{application="vacancy-parser"} 25.0
+# HELP jvm_compilation_time_ms_total The approximate accumulated elapsed time spent in compilation
+# TYPE jvm_compilation_time_ms_total counter
+jvm_compilation_time_ms_total{application="vacancy-parser",compiler="HotSpot 64-Bit Tiered Compilers"} 25390.0
+# HELP jvm_gc_concurrent_phase_time_seconds Time spent in concurrent phase
+# TYPE jvm_gc_concurrent_phase_time_seconds summary
+jvm_gc_concurrent_phase_time_seconds_count{action="end of concurrent GC pause",application="vacancy-parser",cause="No GC",gc="G1 Concurrent GC"} 4
+jvm_gc_concurrent_phase_time_seconds_sum{action="end of concurrent GC pause",application="vacancy-parser",cause="No GC",gc="G1 Concurrent GC"} 0.014
+# HELP jvm_gc_concurrent_phase_time_seconds_max Time spent in concurrent phase
+# TYPE jvm_gc_concurrent_phase_time_seconds_max gauge
+jvm_gc_concurrent_phase_time_seconds_max{action="end of concurrent GC pause",application="vacancy-parser",cause="No GC",gc="G1 Concurrent GC"} 0.011
+# HELP jvm_gc_live_data_size_bytes Size of long-lived heap memory pool after reclamation
+# TYPE jvm_gc_live_data_size_bytes gauge
+jvm_gc_live_data_size_bytes{application="vacancy-parser"} 2.713696E7
+# HELP jvm_gc_max_data_size_bytes Max size of long-lived heap memory pool
+# TYPE jvm_gc_max_data_size_bytes gauge
+jvm_gc_max_data_size_bytes{application="vacancy-parser"} 5.36870912E8
+# HELP jvm_gc_memory_allocated_bytes_total Incremented for an increase in the size of the (young) heap memory pool after one GC to before the next
+# TYPE jvm_gc_memory_allocated_bytes_total counter
+jvm_gc_memory_allocated_bytes_total{application="vacancy-parser"} 1.23731968E9
+# HELP jvm_gc_memory_promoted_bytes_total Count of positive increases in the size of the old generation memory pool before GC to after GC
+# TYPE jvm_gc_memory_promoted_bytes_total counter
+jvm_gc_memory_promoted_bytes_total{application="vacancy-parser"} 2.7432696E7
+# HELP jvm_gc_overhead An approximation of the percent of CPU time used by GC activities over the last lookback period or since monitoring began, whichever is shorter, in the range [0..1]
+# TYPE jvm_gc_overhead gauge
+jvm_gc_overhead{application="vacancy-parser"} 0.0035760518356591896
+# HELP jvm_gc_pause_seconds Time spent in GC pause
+# TYPE jvm_gc_pause_seconds summary
+jvm_gc_pause_seconds_count{action="end of minor GC",application="vacancy-parser",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 8
+jvm_gc_pause_seconds_sum{action="end of minor GC",application="vacancy-parser",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 0.045
+jvm_gc_pause_seconds_count{action="end of minor GC",application="vacancy-parser",cause="Metadata GC Threshold",gc="G1 Young Generation"} 1
+jvm_gc_pause_seconds_sum{action="end of minor GC",application="vacancy-parser",cause="Metadata GC Threshold",gc="G1 Young Generation"} 0.007
+# HELP jvm_gc_pause_seconds_max Time spent in GC pause
+# TYPE jvm_gc_pause_seconds_max gauge
+jvm_gc_pause_seconds_max{action="end of minor GC",application="vacancy-parser",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 0.011
+jvm_gc_pause_seconds_max{action="end of minor GC",application="vacancy-parser",cause="Metadata GC Threshold",gc="G1 Young Generation"} 0.007
+# HELP jvm_memory_committed_bytes The amount of memory in bytes that is committed for the Java virtual machine to use
+# TYPE jvm_memory_committed_bytes gauge
+jvm_memory_committed_bytes{application="vacancy-parser",area="heap",id="G1 Eden Space"} 1.572864E8
+jvm_memory_committed_bytes{application="vacancy-parser",area="heap",id="G1 Old Gen"} 9.961472E7
+jvm_memory_committed_bytes{application="vacancy-parser",area="heap",id="G1 Survivor Space"} 1.1534336E7
+jvm_memory_committed_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'non-nmethods'"} 2555904.0
+jvm_memory_committed_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.1993088E7
+jvm_memory_committed_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'profiled nmethods'"} 3.0670848E7
+jvm_memory_committed_bytes{application="vacancy-parser",area="nonheap",id="Compressed Class Space"} 8388608.0
+jvm_memory_committed_bytes{application="vacancy-parser",area="nonheap",id="Metaspace"} 7.0975488E7
+# HELP jvm_memory_max_bytes The maximum amount of memory in bytes that can be used for memory management
+# TYPE jvm_memory_max_bytes gauge
+jvm_memory_max_bytes{application="vacancy-parser",area="heap",id="G1 Eden Space"} -1.0
+jvm_memory_max_bytes{application="vacancy-parser",area="heap",id="G1 Old Gen"} 5.36870912E8
+jvm_memory_max_bytes{application="vacancy-parser",area="heap",id="G1 Survivor Space"} -1.0
+jvm_memory_max_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'non-nmethods'"} 5840896.0
+jvm_memory_max_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.22908672E8
+jvm_memory_max_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'profiled nmethods'"} 1.22908672E8
+jvm_memory_max_bytes{application="vacancy-parser",area="nonheap",id="Compressed Class Space"} 1.073741824E9
+jvm_memory_max_bytes{application="vacancy-parser",area="nonheap",id="Metaspace"} -1.0
+# HELP jvm_memory_usage_after_gc The percentage of long-lived heap pool used after the last GC event, in the range [0..1]
+# TYPE jvm_memory_usage_after_gc gauge
+jvm_memory_usage_after_gc{application="vacancy-parser",area="heap",pool="long-lived"} 0.07475531101226807
+# HELP jvm_memory_used_bytes The amount of used memory
+# TYPE jvm_memory_used_bytes gauge
+jvm_memory_used_bytes{application="vacancy-parser",area="heap",id="G1 Eden Space"} 1.06954752E8
+jvm_memory_used_bytes{application="vacancy-parser",area="heap",id="G1 Old Gen"} 4.0133952E7
+jvm_memory_used_bytes{application="vacancy-parser",area="heap",id="G1 Survivor Space"} 1.1347648E7
+jvm_memory_used_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'non-nmethods'"} 1780992.0
+jvm_memory_used_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.1955456E7
+jvm_memory_used_bytes{application="vacancy-parser",area="nonheap",id="CodeHeap 'profiled nmethods'"} 3.0636288E7
+jvm_memory_used_bytes{application="vacancy-parser",area="nonheap",id="Compressed Class Space"} 7948648.0
+jvm_memory_used_bytes{application="vacancy-parser",area="nonheap",id="Metaspace"} 7.0054432E7
+# HELP jvm_threads_daemon_threads The current number of live daemon threads
+# TYPE jvm_threads_daemon_threads gauge
+jvm_threads_daemon_threads{application="vacancy-parser"} 50.0
+# HELP jvm_threads_live_threads The current number of live threads including both daemon and non-daemon threads
+# TYPE jvm_threads_live_threads gauge
+jvm_threads_live_threads{application="vacancy-parser"} 63.0
+# HELP jvm_threads_peak_threads The peak live thread count since the Java virtual machine started or peak was reset
+# TYPE jvm_threads_peak_threads gauge
+jvm_threads_peak_threads{application="vacancy-parser"} 64.0
+# HELP jvm_threads_started_threads_total The total number of application threads started in the JVM
+# TYPE jvm_threads_started_threads_total counter
+jvm_threads_started_threads_total{application="vacancy-parser"} 67.0
+# HELP jvm_threads_states_threads The current number of threads
+# TYPE jvm_threads_states_threads gauge
+jvm_threads_states_threads{application="vacancy-parser",state="blocked"} 0.0
+jvm_threads_states_threads{application="vacancy-parser",state="new"} 0.0
+jvm_threads_states_threads{application="vacancy-parser",state="runnable"} 12.0
+jvm_threads_states_threads{application="vacancy-parser",state="terminated"} 0.0
+jvm_threads_states_threads{application="vacancy-parser",state="timed-waiting"} 27.0
+jvm_threads_states_threads{application="vacancy-parser",state="waiting"} 24.0
+# HELP logback_events_total Number of log events that were enabled by the effective log level
+# TYPE logback_events_total counter
+logback_events_total{application="vacancy-parser",level="debug"} 0.0
+logback_events_total{application="vacancy-parser",level="error"} 0.0
+logback_events_total{application="vacancy-parser",level="info"} 971.0
+logback_events_total{application="vacancy-parser",level="trace"} 0.0
+logback_events_total{application="vacancy-parser",level="warn"} 0.0
+# HELP process_cpu_time_ns_total The "cpu time" used by the Java Virtual Machine process
+# TYPE process_cpu_time_ns_total counter
+process_cpu_time_ns_total{application="vacancy-parser"} 3.817E10
+# HELP process_cpu_usage The "recent cpu usage" for the Java Virtual Machine process
+# TYPE process_cpu_usage gauge
+process_cpu_usage{application="vacancy-parser"} 0.002771362586605081
+# HELP process_files_max_files The maximum file descriptor count
+# TYPE process_files_max_files gauge
+process_files_max_files{application="vacancy-parser"} 1048576.0
+# HELP process_files_open_files The open file descriptor count
+# TYPE process_files_open_files gauge
+process_files_open_files{application="vacancy-parser"} 41.0
+# HELP process_start_time_seconds Start time of the process since unix epoch.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds{application="vacancy-parser"} 1.798479271127E9
+# HELP process_uptime_seconds The uptime of the Java virtual machine
+# TYPE process_uptime_seconds gauge
+process_uptime_seconds{application="vacancy-parser"} 17.556
+# HELP system_cpu_count The number of processors available to the Java virtual machine
+# TYPE system_cpu_count gauge
+system_cpu_count{application="vacancy-parser"} 12.0
+# HELP system_cpu_usage The "recent cpu usage" of the system the application is running in
+# TYPE system_cpu_usage gauge
+system_cpu_usage{application="vacancy-parser"} 0.010628465804066543
+# HELP system_load_average_1m The sum of the number of runnable entities queued to available processors and the number of runnable entities running on the available processors averaged over a period of time
+# TYPE system_load_average_1m gauge
+system_load_average_1m{application="vacancy-parser"} 1.9599609375
+# HELP tasks_scheduled_execution_active_seconds  
+# TYPE tasks_scheduled_execution_active_seconds summary
+tasks_scheduled_execution_active_seconds_count{application="vacancy-parser",code_function="dispatch",code_namespace="com.example.vacancyparser.scheduling.VacancyWorker",exception="none",outcome="UNKNOWN"} 0
+tasks_scheduled_execution_active_seconds_sum{application="vacancy-parser",code_function="dispatch",code_namespace="com.example.vacancyparser.scheduling.VacancyWorker",exception="none",outcome="UNKNOWN"} 0.0
+# HELP tasks_scheduled_execution_active_seconds_max  
+# TYPE tasks_scheduled_execution_active_seconds_max gauge
+tasks_scheduled_execution_active_seconds_max{application="vacancy-parser",code_function="dispatch",code_namespace="com.example.vacancyparser.scheduling.VacancyWorker",exception="none",outcome="UNKNOWN"} 0.0
+# HELP tasks_scheduled_execution_seconds  
+# TYPE tasks_scheduled_execution_seconds summary
+tasks_scheduled_execution_seconds_count{application="vacancy-parser",code_function="dispatch",code_namespace="com.example.vacancyparser.scheduling.VacancyWorker",error="none",exception="none",outcome="SUCCESS"} 28
+tasks_scheduled_execution_seconds_sum{application="vacancy-parser",code_function="dispatch",code_namespace="com.example.vacancyparser.scheduling.VacancyWorker",error="none",exception="none",outcome="SUCCESS"} 0.078603619
+# HELP tasks_scheduled_execution_seconds_max  
+# TYPE tasks_scheduled_execution_seconds_max gauge
+tasks_scheduled_execution_seconds_max{application="vacancy-parser",code_function="dispatch",code_namespace="com.example.vacancyparser.scheduling.VacancyWorker",error="none",exception="none",outcome="SUCCESS"} 0.006618345
+# HELP tomcat_sessions_active_current_sessions  
+# TYPE tomcat_sessions_active_current_sessions gauge
+tomcat_sessions_active_current_sessions{application="vacancy-parser"} 0.0
+# HELP tomcat_sessions_active_max_sessions  
+# TYPE tomcat_sessions_active_max_sessions gauge
+tomcat_sessions_active_max_sessions{application="vacancy-parser"} 0.0
+# HELP tomcat_sessions_alive_max_seconds  
+# TYPE tomcat_sessions_alive_max_seconds gauge
+tomcat_sessions_alive_max_seconds{application="vacancy-parser"} 0.0
+# HELP tomcat_sessions_created_sessions_total  
+# TYPE tomcat_sessions_created_sessions_total counter
+tomcat_sessions_created_sessions_total{application="vacancy-parser"} 0.0
+# HELP tomcat_sessions_expired_sessions_total  
+# TYPE tomcat_sessions_expired_sessions_total counter
+tomcat_sessions_expired_sessions_total{application="vacancy-parser"} 0.0
+# HELP tomcat_sessions_rejected_sessions_total  
+# TYPE tomcat_sessions_rejected_sessions_total counter
+tomcat_sessions_rejected_sessions_total{application="vacancy-parser"} 0.0
+# HELP vacancy_db_records_current Current total number of vacancy rows stored in H2
+# TYPE vacancy_db_records_current gauge
+vacancy_db_records_current{application="vacancy-parser",mode="optimized"} 2143.0
+# HELP vacancy_db_records_saved_total Total number of vacancy records persisted into the database
+# TYPE vacancy_db_records_saved_total counter
+vacancy_db_records_saved_total{application="vacancy-parser",mode="optimized"} 965.0
+# HELP vacancy_parsing_duration_seconds End-to-end duration of parsing and saving a single vacancy
+# TYPE vacancy_parsing_duration_seconds histogram
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.001"} 0
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.001048576"} 0
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.001398101"} 1
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.001747626"} 43
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.002097151"} 133
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.002446676"} 256
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.002796201"} 366
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.003145726"} 461
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.003495251"} 574
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.003844776"} 653
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.004194304"} 713
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.005592405"} 858
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.006990506"} 911
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.008388607"} 935
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.009786708"} 950
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.011184809"} 959
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.01258291"} 961
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.013981011"} 968
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.015379112"} 970
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.016777216"} 971
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.022369621"} 972
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.027962026"} 972
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.033554431"} 972
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.039146836"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.044739241"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.050331646"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.055924051"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.061516456"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.067108864"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.089478485"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.111848106"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.134217727"} 973
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.156587348"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.178956969"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.20132659"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.223696211"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.246065832"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.268435456"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.357913941"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.447392426"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.536870911"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.626349396"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.715827881"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.805306366"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.894784851"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="0.984263336"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="1.073741824"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="1.431655765"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="1.789569706"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="2.147483647"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="2.505397588"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="2.863311529"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="3.22122547"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="3.579139411"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="3.937053352"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="4.294967296"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="5.726623061"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="7.158278826"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="8.589934591"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="10.021590356"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="11.453246121"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="12.884901886"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="14.316557651"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="15.748213416"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="17.179869184"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="22.906492245"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="28.633115306"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="30.0"} 974
+vacancy_parsing_duration_seconds_bucket{application="vacancy-parser",mode="optimized",le="+Inf"} 974
+vacancy_parsing_duration_seconds_count{application="vacancy-parser",mode="optimized"} 974
+vacancy_parsing_duration_seconds_sum{application="vacancy-parser",mode="optimized"} 3.795861238
+# HELP vacancy_parsing_duration_seconds_max End-to-end duration of parsing and saving a single vacancy
+# TYPE vacancy_parsing_duration_seconds_max gauge
+vacancy_parsing_duration_seconds_max{application="vacancy-parser",mode="optimized"} 0.136841006
+# HELP vacancy_parsing_errors_total Total number of failed vacancy parse attempts
+# TYPE vacancy_parsing_errors_total counter
+vacancy_parsing_errors_total{application="vacancy-parser",mode="optimized",reason="http_404"} 9.0
+# HELP vacancy_parsing_stage_duration_seconds Duration of an individual vacancy parsing stage
+# TYPE vacancy_parsing_stage_duration_seconds histogram
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.001"} 903
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.001048576"} 908
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.001398101"} 937
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.001747626"} 943
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.002097151"} 947
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.002446676"} 950
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.002796201"} 954
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.003145726"} 958
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.003495251"} 958
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.003844776"} 960
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.004194304"} 961
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.005592405"} 961
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.006990506"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.008388607"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.009786708"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.011184809"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.01258291"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.013981011"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.015379112"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.016777216"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.022369621"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.027962026"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.033554431"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.039146836"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.044739241"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.050331646"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.055924051"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.061516456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.067108864"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.089478485"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.111848106"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.134217727"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.156587348"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.178956969"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.20132659"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.223696211"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.246065832"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.268435456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.357913941"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.447392426"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.536870911"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.626349396"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.715827881"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.805306366"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.894784851"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="0.984263336"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="1.073741824"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="1.431655765"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="1.789569706"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="2.147483647"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="2.505397588"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="2.863311529"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="3.22122547"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="3.579139411"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="3.937053352"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="4.294967296"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="5.726623061"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="7.158278826"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="8.589934591"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="10.021590356"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="11.453246121"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="12.884901886"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="14.316557651"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="15.748213416"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="17.179869184"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="22.906492245"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="28.633115306"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="30.0"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="db_save",le="+Inf"} 965
+vacancy_parsing_stage_duration_seconds_count{application="vacancy-parser",mode="optimized",stage="db_save"} 965
+vacancy_parsing_stage_duration_seconds_sum{application="vacancy-parser",mode="optimized",stage="db_save"} 0.531242525
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.001"} 938
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.001048576"} 944
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.001398101"} 952
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.001747626"} 954
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.002097151"} 958
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.002446676"} 959
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.002796201"} 959
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.003145726"} 959
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.003495251"} 962
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.003844776"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.004194304"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.005592405"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.006990506"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.008388607"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.009786708"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.011184809"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.01258291"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.013981011"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.015379112"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.016777216"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.022369621"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.027962026"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.033554431"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.039146836"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.044739241"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.050331646"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.055924051"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.061516456"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.067108864"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.089478485"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.111848106"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.134217727"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.156587348"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.178956969"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.20132659"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.223696211"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.246065832"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.268435456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.357913941"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.447392426"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.536870911"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.626349396"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.715827881"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.805306366"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.894784851"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="0.984263336"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="1.073741824"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="1.431655765"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="1.789569706"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="2.147483647"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="2.505397588"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="2.863311529"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="3.22122547"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="3.579139411"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="3.937053352"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="4.294967296"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="5.726623061"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="7.158278826"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="8.589934591"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="10.021590356"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="11.453246121"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="12.884901886"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="14.316557651"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="15.748213416"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="17.179869184"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="22.906492245"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="28.633115306"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="30.0"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="dom_parse",le="+Inf"} 965
+vacancy_parsing_stage_duration_seconds_count{application="vacancy-parser",mode="optimized",stage="dom_parse"} 965
+vacancy_parsing_stage_duration_seconds_sum{application="vacancy-parser",mode="optimized",stage="dom_parse"} 0.418141672
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.001"} 935
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.001048576"} 938
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.001398101"} 951
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.001747626"} 956
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.002097151"} 958
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.002446676"} 958
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.002796201"} 960
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.003145726"} 960
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.003495251"} 960
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.003844776"} 960
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.004194304"} 961
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.005592405"} 962
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.006990506"} 962
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.008388607"} 962
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.009786708"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.011184809"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.01258291"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.013981011"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.015379112"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.016777216"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.022369621"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.027962026"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.033554431"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.039146836"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.044739241"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.050331646"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.055924051"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.061516456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.067108864"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.089478485"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.111848106"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.134217727"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.156587348"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.178956969"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.20132659"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.223696211"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.246065832"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.268435456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.357913941"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.447392426"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.536870911"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.626349396"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.715827881"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.805306366"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.894784851"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="0.984263336"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="1.073741824"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="1.431655765"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="1.789569706"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="2.147483647"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="2.505397588"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="2.863311529"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="3.22122547"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="3.579139411"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="3.937053352"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="4.294967296"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="5.726623061"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="7.158278826"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="8.589934591"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="10.021590356"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="11.453246121"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="12.884901886"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="14.316557651"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="15.748213416"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="17.179869184"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="22.906492245"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="28.633115306"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="30.0"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="extract_fields",le="+Inf"} 965
+vacancy_parsing_stage_duration_seconds_count{application="vacancy-parser",mode="optimized",stage="extract_fields"} 965
+vacancy_parsing_stage_duration_seconds_sum{application="vacancy-parser",mode="optimized",stage="extract_fields"} 0.389185602
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.001"} 14
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.001048576"} 27
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.001398101"} 224
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.001747626"} 402
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.002097151"} 557
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.002446676"} 689
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.002796201"} 778
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.003145726"} 826
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.003495251"} 860
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.003844776"} 886
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.004194304"} 901
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.005592405"} 939
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.006990506"} 949
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.008388607"} 953
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.009786708"} 956
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.011184809"} 958
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.01258291"} 961
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.013981011"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.015379112"} 963
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.016777216"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.022369621"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.027962026"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.033554431"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.039146836"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.044739241"} 964
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.050331646"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.055924051"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.061516456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.067108864"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.089478485"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.111848106"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.134217727"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.156587348"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.178956969"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.20132659"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.223696211"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.246065832"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.268435456"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.357913941"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.447392426"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.536870911"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.626349396"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.715827881"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.805306366"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.894784851"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="0.984263336"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="1.073741824"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="1.431655765"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="1.789569706"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="2.147483647"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="2.505397588"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="2.863311529"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="3.22122547"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="3.579139411"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="3.937053352"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="4.294967296"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="5.726623061"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="7.158278826"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="8.589934591"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="10.021590356"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="11.453246121"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="12.884901886"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="14.316557651"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="15.748213416"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="17.179869184"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="22.906492245"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="28.633115306"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="30.0"} 965
+vacancy_parsing_stage_duration_seconds_bucket{application="vacancy-parser",mode="optimized",stage="fetch_html",le="+Inf"} 965
+vacancy_parsing_stage_duration_seconds_count{application="vacancy-parser",mode="optimized",stage="fetch_html"} 965
+vacancy_parsing_stage_duration_seconds_sum{application="vacancy-parser",mode="optimized",stage="fetch_html"} 2.241444241
+# HELP vacancy_parsing_stage_duration_seconds_max Duration of an individual vacancy parsing stage
+# TYPE vacancy_parsing_stage_duration_seconds_max gauge
+vacancy_parsing_stage_duration_seconds_max{application="vacancy-parser",mode="optimized",stage="db_save"} 0.00728337
+vacancy_parsing_stage_duration_seconds_max{application="vacancy-parser",mode="optimized",stage="dom_parse"} 0.06279854
+vacancy_parsing_stage_duration_seconds_max{application="vacancy-parser",mode="optimized",stage="extract_fields"} 0.019103201
+vacancy_parsing_stage_duration_seconds_max{application="vacancy-parser",mode="optimized",stage="fetch_html"} 0.049078755
+# HELP vacancy_parsing_success_total Total number of successfully parsed vacancies
+# TYPE vacancy_parsing_success_total counter
+vacancy_parsing_success_total{application="vacancy-parser",mode="optimized"} 965.0

@@ -1,0 +1,15 @@
+command_output: 548076:
+Dumping heap to /home/unix-user/projects/vacancy-parser-apm/target/exp-run/heap-baseline.hprof ...
+Heap dump file created [83569997 bytes in 0.151 secs]
+file_path: heap-baseline.hprof
+file_size_bytes: 83569997
+file_size_mb: 79.70
+hprof_header: JAVA PROFILE 1.0.2
+id_size_bytes: 8
+record_counts:
+  0x01 (UTF8_STRING): 203764
+  0x02 (LOAD_CLASS): 13880
+  0x04 (STACK_FRAME): 1143
+  0x05 (STACK_TRACE): 115
+  0x1C (HEAP_DUMP_SEGMENT): 70
+  0x2C (HEAP_DUMP_END): 1
